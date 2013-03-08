@@ -7,7 +7,7 @@
 - [**congestion-watcher**](https://github.com/hibari/congestion-watcher)
 - [**gmt-util**](https://github.com/hibari/gmt-util)
 - [**lager**](https://github.com/hibari/lager)
-  (forked from [basho/lager](https://github.com/basho/lager))
+  (forked from [basho/lager](https://github.com/basho/lager), since Hibari v0.3.0)
 - [**meck**](https://github.com/hibari/meck)
   (forked from [eproxus/meck](https://github.com/eproxus/meck))
 - [**qc**](https://github.com/hibari/qc)
@@ -26,7 +26,7 @@
 - [**cluster-info**](https://github.com/hibari/cluster-info)
 - [**gmt-util**](https://github.com/hibari/gmt-util)
 - [**lager**](https://github.com/hibari/lager)
-  (forked from [basho/lager](https://github.com/basho/lager))
+  (forked from [basho/lager](https://github.com/basho/lager), since Hibari v0.3.0)
 
 
 ## Hibari UBF and Thrift
