@@ -76,7 +76,8 @@
 
 - [**s3**](https://github.com/hibari-labs/s3)
   (external project on [**hibari-labs**](https://github.com/hibari-labs/))
-- [**rebar**](https://github.com/hibari/rebar) (forked from [basho/rebar]())
+- [**rebar**](https://github.com/hibari/rebar)
+  (forked from [basho/rebar](https://github.com/basho/rebar))
 
 
 # Notes on Third-party Libraries
