@@ -1,4 +1,4 @@
-## Hibari Core
+## Hibari Server Core
 
 - [**gdss-admin**](https://github.com/hibari/gdss-admin)
 - [**gdss-brick**](https://github.com/hibari/gdss-brick)
@@ -19,7 +19,7 @@
   (forked from [basho/riak_err](https://github.com/basho/riak_err), Hibari v0.1.4 -- v0.1.10)
 
 
-## Hibari Erlang client
+## Hibari Native Erlang Client
 
 - [**gdss-client**](https://github.com/hibari/gdss-client)
 - [**gdss-brick**](https://github.com/hibari/gdss-brick)
@@ -29,7 +29,7 @@
   (forked from [basho/lager](https://github.com/basho/lager), since Hibari v0.3.0)
 
 
-## Hibari UBF and Thrift
+## Hibari UBF and Thrift Server
 
 - [**gdss-ubf-proto**](https://github.com/hibari/gdss-ubf-proto)
 - [**ubf-thrift**](https://github.com/hibari/ubf-thrift)
@@ -40,7 +40,7 @@
 - Hibari Core
 
 
-## Hibari S3
+## Hibari S3 Server
 
 **External Project on [hibari-labs](https://github.com/hibari-labs/)**
 
@@ -49,7 +49,7 @@
 - Hibari Core
 
 
-## Hibari JSON-RPC
+## Hibari JSON-RPC Server
 
 **External Project on [hibari-labs](https://github.com/hibari-labs/)**
 
