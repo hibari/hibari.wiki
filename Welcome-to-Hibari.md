@@ -1,5 +1,3 @@
-# Welcome to Hibari
-
 Hibari is a production-ready, distributed, key-value, big-data
 store (NOSQL database).  Hibari uses chain replication for strong
 consistency, high-availability, and durability. Hibari has excellent
