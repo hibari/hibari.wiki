@@ -66,7 +66,7 @@ page in Hibari Wiki for details.
 
 Please see
 the [**Roadmap**](https://github.com/hibari/hibari/wiki/Roadmap) page
-in Hibari Wiki for the planned features in Hibari v0.3, v0.5, and v0.6.
+in Hibari Wiki for the planned features for Hibari v0.3, v0.5, and v0.6.
 
 
 # License
