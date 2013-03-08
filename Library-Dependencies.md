@@ -51,7 +51,7 @@
 
 ## Hibari JSON-RPC
 
-**External Project on [hibari-labs]()**
+**External Project on [hibari-labs](https://github.com/hibari-labs/)**
 
 - [**gdss-json-rpc**](https://github.com/hibari-labs/gdss-json-rpc)
 - [**ubf-jsonrpc**](https://github.com/hibari-labs/ubf-jsonrpc)
