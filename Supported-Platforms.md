@@ -1,4 +1,4 @@
-Hibari is written in 100% Erlang/OTP.
+Hibari is written in pure Erlang/OTP.
 
 - **Linux x86_64**
   * RHEL/CentOS 5.x and 6.x
