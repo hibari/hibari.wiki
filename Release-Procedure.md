@@ -34,10 +34,13 @@ This document is for Hibari committer.
 1. Download RC
 
 ```sh
-$ mkdir hibari-release-x.y
-$ cd hibari-release-x.y
-$ repo init -u git://github.com/hibari/manifests.git -m hibari-default.xml -b release-x.y --config-name
+$ RELEASE_BRANCH=release-x.y
+$ mkdir hibari-$RELEASE_BRANCH
+$ cd hibari-$RELEASE_BRANCH
+$ repo init -u git://github.com/hibari/manifests.git -m hibari-default.xml -b $RELEASE_BRANCH --config-name
 $ repo sync
+$ repo forall -c "git branch $RELEASE_BRANCH origin/$RELEASE_BRANCH"
+$ repo forall -c "git checkout $RELEASE_BRANCH"
 ```
 
 2. Test RC
