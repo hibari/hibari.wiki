@@ -2,7 +2,7 @@ This document is for Hibari committer.
 
 **@TODO** Create scripts to perform each step
 
-# Update Dev Branches
+## Update Dev Branches
 
 1. **hibari/dev** - Check dialyzer warnings
 2. **hibari/dev** - Verify that the release note is up-to-date
@@ -11,18 +11,30 @@ This document is for Hibari committer.
 5. **hibari/dev** - Run `make check-package` once again
 
 
-# Create and Test RC Branches
+## For a Major Release, Create Release Branch
 
-1. **sub-project/dev** - Create RC branch `release-x.y.z-RC` from dev branch
-2. **hibari/dev** - Create RC branch `release-x.y.z-RC` from dev branch
-3. **hibari/rc** - Update deps version numbers in `rebar.config`
-4. **hibari/rc** - Change XDIST from "dev" to "rcN" in Makefile
-5. **manifests/dev** - Create RC branch `release-x.y.z-RC` from dev branch
-6. **manifests/rc** - Set `revision="release-x.y.z-RCn"`
-7. `repo init ...; repo sync` and test RC
+1. **sub-project/dev** - Create release branch `release-x.y` from dev branch
+2. **hibari/dev** - Create release branch `release-x.y` from dev branch
+3. **hibari/rc** - Change XDIST from "dev" to "rc" in Makefile
+4. **manifests/dev** - Create release branch `release-x.y` from dev branch
+5. **manifests/rc** - Set `revision="release-x.y"`
 
 
-# Make GA Release
+## For a Minor Release, Marge Dev into the Release Branch
+
+1. **sub-project/rc** - Merge dev branch into `release-x.y` branch
+2. **hibari/rc** - Merge dev branch into `release-x.y` branch
+3. **hibari/rc** - Change XDIST form "dev" to "rc" in Makefile
+4. **manifests/rc** - Merge dev branch into `release-x.y` branch
+5. **manifests/rc** - Set `revision="release-x.y"`
+
+
+## Test RC
+
+1. `repo init ...; repo sync` and test RC
+
+
+## Make GA Release
 
 1. **hibari-doc/dev** - Verify the documentations are up-to-date
 2. **sub-project/main** - Merge RC branch into master branch (`git merge --no-ff`)
@@ -37,6 +49,6 @@ This document is for Hibari committer.
 11. Update Hibari Documents on the web
 
 
-# Post GA Release
+## Post GA Release
 
 1. **hibari/dev** - Update the version number in `rel/reltool.config`
