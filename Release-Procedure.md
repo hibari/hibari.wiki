@@ -31,7 +31,16 @@ This document is for Hibari committer.
 
 ## Test RC
 
-1. `repo init ...; repo sync` and test RC
+1. Download RC
+
+```sh
+$ mkdir hibari-release-x.y
+$ cd hibari-release-x.y
+$ repo init -u git://github.com/hibari/manifests.git -m hibari-default.xml -b release-x.y --config-name
+$ repo sync
+```
+
+2. Test RC
 
 
 ## Make GA Release
