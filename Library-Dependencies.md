@@ -74,8 +74,8 @@
 - [**mochiweb**](https://github.com/hibari-labs/mochiweb)
   (forked from [mochi/mochiweb](https://github.com/mochi/mochiweb))
 - Hibari UBF
-- Hibari Erlang client
-- Hibari Core
+- Hibari Native Erlang Client
+- Hibari Server Core
 
 
 ## Hibari Doc
