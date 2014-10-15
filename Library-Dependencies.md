@@ -51,8 +51,8 @@
 - [**pmod_transform**](https://github.com/hibari/pmod_transform)
   (forked from [ubf/pmod_transform](https://github.com/ubf/pmod_transform), 
   will be introduced in Hibari v0.3.1)
-- Hibari Erlang client
-- Hibari Core
+- Hibari Native Erlang Client
+- Hibari Server Core
 
 
 ## Hibari S3 Server
