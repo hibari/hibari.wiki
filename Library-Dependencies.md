@@ -8,7 +8,7 @@
 - [**gmt-util**](https://github.com/hibari/gmt-util)
 - [leveldb-erlang/**h2leveldb**](https://github.com/leveldb-erlang/h2leveldb)
   (since Hibari v0.3.0)
-- [leveldb-erlang/**HyperLevelDB**](https://github.com/leveldb-erlang/h2leveldb)
+- [leveldb-erlang/**HyperLevelDB**](https://github.com/leveldb-erlang/HyperLevelDB)
   (forked from [rescrv/HyperLevelDB](https://github.com/rescrv/HyperLevelDB), since Hibari v0.3.0)
 - [leveldb-erlang/**snappy**](https://github.com/leveldb-erlang/snappy)
   (forked from [google/snappy](https://github.com/google/snappy), since Hibari v0.3.0)
@@ -23,7 +23,7 @@
 - [**qc**](https://github.com/hibari/qc)
   (forked from [norton/qc](https://github.com/norton/qc))
 - [**sext**](https://github.com/hibari/sext)
-  (forked from [uwiger/sext](github.com/uwiger/sext), since Hibari v0.3.0)
+  (forked from [uwiger/sext](https://github.com/uwiger/sext), since Hibari v0.3.0)
 
 **Obsolete**
 
