@@ -6,12 +6,24 @@
 - [**partition-detector**](https://github.com/hibari/partition-detector)
 - [**congestion-watcher**](https://github.com/hibari/congestion-watcher)
 - [**gmt-util**](https://github.com/hibari/gmt-util)
+- [leveldb-erlang/**h2leveldb**](https://github.com/leveldb-erlang/h2leveldb)
+  (since Hibari v0.3.0)
+- [leveldb-erlang/**HyperLevelDB**](https://github.com/leveldb-erlang/h2leveldb)
+  (forked from [rescrv/HyperLevelDB](https://github.com/rescrv/HyperLevelDB), since Hibari v0.3.0)
+- [leveldb-erlang/**snappy**](https://github.com/leveldb-erlang/snappy)
+  (forked from [google/snappy](https://github.com/google/snappy), since Hibari v0.3.0)
+- [**bear**](https://github.com/hibari/bear)
+  (forked from [boundary/bear](https://github.com/boundary/bear), since Hibari v0.3.0)
+- [**folsom**](https://github.com/hibari/folsom)
+  (forked from [boundary/folsom](https://github.com/boundary/folsom), since Hibari v0.3.0)
 - [**lager**](https://github.com/hibari/lager)
   (forked from [basho/lager](https://github.com/basho/lager), since Hibari v0.3.0)
 - [**meck**](https://github.com/hibari/meck)
   (forked from [eproxus/meck](https://github.com/eproxus/meck))
 - [**qc**](https://github.com/hibari/qc)
   (forked from [norton/qc](https://github.com/norton/qc))
+- [**sext**](https://github.com/hibari/sext)
+  (forked from [uwiger/sext](github.com/uwiger/sext), since Hibari v0.3.0)
 
 **Obsolete**
 
@@ -36,6 +48,9 @@
   (forked from [ubf/ubf-thrift](https://github.com/ubf/ubf-thrift))
 - [**ubf**](https://github.com/hibari/ubf)
   (forked from [ubf/ubf](https://github.com/ubf/ubf))
+- [**pmod_transform**](https://github.com/hibari/pmod_transform)
+  (forked from [ubf/pmod_transform](https://github.com/ubf/pmod_transform), 
+  will be introduced in Hibari v0.3.1)
 - Hibari Erlang client
 - Hibari Core
 
@@ -78,10 +93,3 @@
   (external project on [**hibari-labs**](https://github.com/hibari-labs/))
 - [**rebar**](https://github.com/hibari/rebar)
   (forked from [basho/rebar](https://github.com/basho/rebar))
-
-
-# Notes on Third-party Libraries
-
-- **ubf-jsonrpc** (fork) may be deleted
-- **mochiweb** (fork)  may be deleted
-- **rebar** (fork) may be deleted, note: there are some not-merged branches
