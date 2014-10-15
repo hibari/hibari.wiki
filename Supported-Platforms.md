@@ -1,11 +1,15 @@
-Hibari is written in pure Erlang/OTP.
+Hibari is written in Erlang/OTP.
 
-- **Linux x86_64**
-  * RHEL/CentOS 5.x and 6.x
+- **GNU Linux x86_64**
+  * RHEL/CentOS 5.x, 6.x and 7.x
   * Ubuntu 12.04 LTS or newer
 
-- **Linux ARMv7**
+- **GNU Linux ARMv7**
   * Ubuntu 12.04 LTS or newer
 
-- **Unix Solaris variants**
-  * Joyent SmartOS (64 bit), will be supported from Hibari v0.3
+- **BSD**
+  * FreeBSD RELEASE-10.0
+
+- **illumos (Unix Solaris variants)**
+  * Joyent SmartOS (64 bit)
+  * OmniTI OmniOS (64 bit)
