@@ -49,7 +49,7 @@
 - [**ubf**](https://github.com/hibari/ubf)
   (forked from [ubf/ubf](https://github.com/ubf/ubf))
 - [**pmod_transform**](https://github.com/hibari/pmod_transform)
-  (forked from [ubf/pmod_transform](https://github.com/ubf/pmod_transform), 
+  (forked from [erlang/pmod_transform](https://github.com/erlang/pmod_transform), 
   will be introduced in Hibari v0.3.1)
 - Hibari Native Erlang Client
 - Hibari Server Core
@@ -60,8 +60,8 @@
 **External Project on [hibari-labs](https://github.com/hibari-labs/)**
 
 - [**gdss-s3-proto**](https://github.com/hibari-labs/gdss-s3-proto)
-- Hibari Erlang client
-- Hibari Core
+- Hibari Native Erlang Client
+- Hibari Server Core
 
 
 ## Hibari JSON-RPC Server
