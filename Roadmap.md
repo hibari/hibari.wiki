@@ -34,8 +34,10 @@ These v0.1.x releases are considered **unstable**.
 ## v0.3 series (unstable)
 
 Hibari v0.3 series will have some client API changes as well as having
-sample Erlang client codes and a Basho Bench driver. It will also
-start to support deploying on Joyent SmartOS.
+scavenger (aka compaction) enhancement and new disk storage format for
+optimal read performance and disk space efficiency. It will also
+include support for latest Erlang/OTP releases and new platforms
+such as FreeBSD and SmartOS.
 
 These v0.3.x releases will be considered **unstable**.
 
