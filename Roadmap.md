@@ -41,7 +41,7 @@ such as FreeBSD and SmartOS.
 
 These v0.3.x releases will be considered **unstable**.
 
-- **v0.3.0** - Not Released (Early, 2015)
+- **v0.3.0** - Not Released (Early 2015)
   * **New Client API - Server Side Copy and Rename**.
     (Link to [updated documentation](https://github.com/hibari/hibari-doc/blob/norton-server-rename/src/hibari/hibari-app-developer-guide.en.txt#L1876),
     Link to [GitHub issue](https://github.com/hibari/gdss-brick/issues/2))
