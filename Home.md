@@ -9,8 +9,19 @@ performance especially for read and large value operations.
 ## News
 
 - Apr 5, 2015 (Planned) - **Hibari v0.1.11 Released**. [Release Notes](https://github.com/hibari/hibari/blob/master/relnotes/v0.1.11.txt)
+  * Update for Erlang/OTP 17 and R16. (Note: Erlang/OTP releases prior
+    to R16 are no longer supported)
+  * Update external libraries such as UBF
+  * Enhanced client API: server side rename and server side timestamp
+  * New logging format. Introduce Basho Lager for more traditional
+    logging that plays nicely with UNIX logging tools like logrotate and
+    syslog
 - Feb 4, 2013 - **Hibari v0.1.10 Released**. [Release Notes](https://github.com/hibari/hibari/blob/master/relnotes/v0.1.10.txt)
-
+  * A bug fix in Python EBF Client
+  * Update for Erlang/OTP R15
+  * Support for building on Ubuntu, including ARMv7 architecture
+  * Remove S3 and JSON-RPC components from Hibari distribution. They
+    will become separate projects  
 - [**Older News**](https://github.com/hibari/hibari/wiki/Hot-News)
 
 
