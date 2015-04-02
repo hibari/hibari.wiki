@@ -30,13 +30,13 @@ These v0.1.x releases are considered **stable**.
     projects and will use `rebar` to manage dependencies. (Hibari will
     continue using `repo`)
 
-- v0.1.11** Released on Apr 5, 2015 (Planned)
+- **v0.1.11** Released on Apr 5, 2015 (Planned)
   * Update for Erlang/OTP 17 and R16. (Note: Erlang/OTP releases prior
     to R16 are no longer supported)
   * Update external libraries such as UBF to the latest versions
   * Enhanced client API: server side rename and server side timestamp
   * Introduce [Basho Lager](https://github.com/basho/lager) for
-    **more traditional logging** that plays nicely with UNIX logging
+    more traditional logging that plays nicely with UNIX logging
     tools like `logrotate` and `syslog`.
 
 ## v0.3 series (unstable)
@@ -81,8 +81,7 @@ clients.
 These v0.5.x releases will be considered **unstable**.
 
 - **v0.5** - Not Released
-  * **A complete Thrift API** (`do`, `get_many`, and `testset` flag
-    for `set` and `replace`)
+  * **A complete UBF-based API**
   * More `hibari` and `hibari-admin` commands (e.g. control and
     monitor scavenger)
   * Delete table operation, which is missing in earlier series
