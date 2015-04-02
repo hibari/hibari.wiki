@@ -5,17 +5,13 @@ store (NOSQL database).  Hibari uses chain replication for strong
 consistency, high-availability, and durability. Hibari has excellent
 performance especially for read and large value operations.
 
-**Product Info** (Cloudian, Inc.)
-
-- [Hibari White Paper](http://www.cloudian.com/cloud-storage-products/white-papers/2011-08-Hibari-Whitepaper.pdf) (PDF format, 558KB)
-- [Hibari NOSQL Database (Japanese)](http://www.cloudian.jp/technologies/hibari-nosql-database.html)
-
 
 # News
 
-- Feb 4, 2013 - **Hibari v0.1.10 Released**. [Release Note](https://github.com/hibari/hibari/blob/master/relnotes/v0.1.10.txt)
+- Apr 5, 2015 (Planned) - **Hibari v0.1.11 Released**. [Release Notes](https://github.com/hibari/hibari/blob/master/relnotes/v0.1.11.txt)
+- Feb 4, 2013 - **Hibari v0.1.10 Released**. [Release Notes](https://github.com/hibari/hibari/blob/master/relnotes/v0.1.10.txt)
 
-- [**More News**](https://github.com/hibari/hibari/wiki/Hot-News)
+- [**Older News**](https://github.com/hibari/hibari/wiki/Hot-News)
 
 
 # Quick Start
@@ -49,7 +45,9 @@ used in production. All other client APIs (Thrift, JSON-RPC, UBF, and
 S3) are still in proof of concept stage and only implement basic
 operations.
 
-Hibari v0.5 will have a full-featured Thrift client.
+If you need a client library for other programming language, please
+feel free to post a request at the
+[Hibari mailing list](http://groups.google.com/forum/#!forum/hibaridb-users)
 
 
 # Supported Platforms
@@ -71,6 +69,7 @@ in Hibari Wiki for the planned features for Hibari v0.3, v0.5, and v0.6.
 
 # License
 
+```
 Copyright (c) 2005-2014 Hibari developers.  All rights reserved.
 
 Licensed under the Apache License, Version 2.0 (the "License");
@@ -84,6 +83,7 @@ distributed under the License is distributed on an "AS IS" BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
+```
 
 
 ## Note for License
