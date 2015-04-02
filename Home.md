@@ -11,7 +11,7 @@ performance especially for read and large value operations.
 - Apr 5, 2015 (Planned) - **Hibari v0.1.11 Released**. [Release Notes](https://github.com/hibari/hibari/blob/master/relnotes/v0.1.11.txt)
   * Update for Erlang/OTP 17 and R16. (Note: Erlang/OTP releases prior
     to R16 are no longer supported)
-  * Update external libraries such as UBF
+  * Update external libraries such as UBF to the latest versions
   * Enhanced client API: server side rename and server side timestamp
   * New logging format. Introduce Basho Lager for more traditional
     logging that plays nicely with UNIX logging tools like logrotate and
