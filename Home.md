@@ -6,7 +6,7 @@ consistency, high-availability, and durability. Hibari has excellent
 performance especially for read and large value operations.
 
 
-# News
+## News
 
 - Apr 5, 2015 (Planned) - **Hibari v0.1.11 Released**. [Release Notes](https://github.com/hibari/hibari/blob/master/relnotes/v0.1.11.txt)
 - Feb 4, 2013 - **Hibari v0.1.10 Released**. [Release Notes](https://github.com/hibari/hibari/blob/master/relnotes/v0.1.10.txt)
@@ -14,7 +14,7 @@ performance especially for read and large value operations.
 - [**Older News**](https://github.com/hibari/hibari/wiki/Hot-News)
 
 
-# Quick Start
+## Quick Start
 
 Please read **Getting Started** section of Hibari Application
 Developer Guide.
@@ -23,7 +23,7 @@ Developer Guide.
 - [Japanese Version](http://hibari.github.com/hibari-doc/hibari-app-developer-guide.ja.html#getting-started)
 
 
-# Hibari Documentation
+## Hibari Documentation
 
 - [English Version](http://hibari.github.com/hibari-doc/)
 - [Japanese Version](http://hibari.github.com/hibari-doc/)
@@ -32,13 +32,13 @@ They are a bit **outdated** -- sorry, but documentation rework is
 planned for Hibari v0.6.
 
 
-# Mailing Lists
+## Mailing Lists
 
 - [Google Group **hibaridb-users** for English Speakers](http://groups.google.com/forum/#!forum/hibaridb-users)
 - [Google Group **hibaridb-users-ja** for Japanese Speakers](http://groups.google.com/forum/#!forum/hibaridb-users-ja)
 
 
-# Hibari Clients
+## Hibari Clients
 
 As of Hibari v0.1 (since year 2010), only the native Erlang client is
 used in production. All other client APIs (Thrift, JSON-RPC, UBF, and
@@ -50,7 +50,7 @@ feel free to post a request at the
 [Hibari mailing list](http://groups.google.com/forum/#!forum/hibaridb-users).
 
 
-# Supported Platforms
+## Supported Platforms
 
 Hibari is written in pure Erlang/OTP and runs on many Unix/Linux
 platforms.
@@ -60,14 +60,14 @@ the [**Supported Platforms**](https://github.com/hibari/hibari/wiki/Supported-Pl
 page in Hibari Wiki for details.
 
 
-# Roadmap
+## Roadmap
 
 Please see
 the [**Roadmap**](https://github.com/hibari/hibari/wiki/Roadmap) page
 in Hibari Wiki for the planned features for Hibari v0.3, v0.5, and v0.6.
 
 
-# License
+## License
 
 ```
 Copyright (c) 2005-2015 Hibari developers.  All rights reserved.
@@ -86,7 +86,7 @@ limitations under the License.
 ```
 
 
-## Note for License
+### Note for License
 
 Hibari has decided to display "Hibari developers" as the copyright
 holder name in the source code files and manuals. Actual copyright
