@@ -8,7 +8,7 @@ performance especially for read and large value operations.
 
 ## News
 
-- Apr 5, 2015 (Planned) - **Hibari v0.1.11 Released**. [Release Notes](https://github.com/hibari/hibari/blob/master/relnotes/v0.1.11.txt)
+- Apr 5, 2015 - **Hibari v0.1.11 Released**. [Release Notes](https://github.com/hibari/hibari/blob/master/relnotes/v0.1.11.txt)
   * Update for Erlang/OTP 17 and R16. (Note: Erlang/OTP releases prior
     to R16 are no longer supported)
   * Update external libraries such as UBF to the latest versions
