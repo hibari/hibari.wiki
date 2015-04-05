@@ -30,7 +30,7 @@ These v0.1.x releases are considered **stable**.
     projects and will use `rebar` to manage dependencies. (Hibari will
     continue using `repo`)
 
-- **v0.1.11** Released on Apr 5, 2015 (Planned)
+- **v0.1.11** Released on Apr 5, 2015
   * Update for Erlang/OTP 17 and R16. (Note: Erlang/OTP releases prior
     to R16 are no longer supported)
   * Update external libraries such as UBF to the latest versions
