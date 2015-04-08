@@ -68,7 +68,6 @@ These v0.3.x releases will be considered **unstable**.
     based Solaris variant armed with ZFS, DTrace, Zones and KVM)
 
 - **v0.3.1** - Not Released
-  * The latest external libraries (ubf and ubf-thrift)
   * Sample codes for Erlang native client (`brick_simple`)
   * **Basho Bench driver**
 
