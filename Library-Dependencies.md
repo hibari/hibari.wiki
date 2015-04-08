@@ -1,5 +1,7 @@
 ## Hibari Server Core
 
+Since Hibari v0.1.11, Erlang/OTP R16 or newer is required.
+
 - [**gdss-admin**](https://github.com/hibari/gdss-admin)
 - [**gdss-brick**](https://github.com/hibari/gdss-brick)
 - [**cluster-info**](https://github.com/hibari/cluster-info)
@@ -33,6 +35,8 @@
 
 ## Hibari Native Erlang Client
 
+Erlang/OTP R14 or newer is required.
+
 - [**gdss-client**](https://github.com/hibari/gdss-client)
 - [**gdss-brick**](https://github.com/hibari/gdss-brick)
 - [**cluster-info**](https://github.com/hibari/cluster-info)
@@ -42,6 +46,8 @@
 
 
 ## Hibari UBF and Thrift Server
+
+Since Hibari v0.1.11, Erlang/OTP R16 or newer is required.
 
 - [**gdss-ubf-proto**](https://github.com/hibari/gdss-ubf-proto)
 - [**ubf-thrift**](https://github.com/hibari/ubf-thrift)
