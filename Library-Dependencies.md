@@ -17,7 +17,7 @@
 - [**folsom**](https://github.com/hibari/folsom)
   (forked from [boundary/folsom](https://github.com/boundary/folsom), since Hibari v0.3.0)
 - [**lager**](https://github.com/hibari/lager)
-  (forked from [basho/lager](https://github.com/basho/lager), since Hibari v0.3.0)
+  (forked from [basho/lager](https://github.com/basho/lager), since Hibari v0.1.11)
 - [**meck**](https://github.com/hibari/meck)
   (forked from [eproxus/meck](https://github.com/eproxus/meck))
 - [**qc**](https://github.com/hibari/qc)
