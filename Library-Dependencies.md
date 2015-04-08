@@ -38,7 +38,7 @@
 - [**cluster-info**](https://github.com/hibari/cluster-info)
 - [**gmt-util**](https://github.com/hibari/gmt-util)
 - [**lager**](https://github.com/hibari/lager)
-  (forked from [basho/lager](https://github.com/basho/lager), since Hibari v0.3.0)
+  (forked from [basho/lager](https://github.com/basho/lager), since Hibari v0.1.11)
 
 
 ## Hibari UBF and Thrift Server
