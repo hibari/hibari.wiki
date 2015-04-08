@@ -74,13 +74,13 @@ These v0.3.x releases will be considered **unstable**.
 
 ## v0.5 series (unstable)
 
-Hibari v0.5 series will have a complete UBF-based API for non-Erlang
+Hibari v0.5 series will have a complete Thrift-based API for non-Erlang
 clients.
 
 These v0.5.x releases will be considered **unstable**.
 
 - **v0.5** - Not Released
-  * **A complete UBF-based API**
+  * **A complete Thrift-based API**
   * More `hibari` and `hibari-admin` commands (e.g. control and
     monitor scavenger)
   * Delete table operation, which is missing in earlier series
