@@ -20,6 +20,8 @@ Since Hibari v0.1.11, Erlang/OTP R16 or newer is required.
   (forked from [boundary/folsom](https://github.com/boundary/folsom), since Hibari v0.3.0)
 - [**lager**](https://github.com/hibari/lager)
   (forked from [basho/lager](https://github.com/basho/lager), since Hibari v0.1.11)
+- [**eper**](https://github.com/hibari/eper)
+  (forked from [massemanet/eper](https://github.com/massemanet/eper), since Hibari v0.1.12)
 - [**meck**](https://github.com/hibari/meck)
   (forked from [eproxus/meck](https://github.com/eproxus/meck))
 - [**qc**](https://github.com/hibari/qc)
@@ -97,5 +99,3 @@ Since Hibari v0.1.11, Erlang/OTP R16 or newer is required.
 
 - [**s3**](https://github.com/hibari-labs/s3)
   (external project on [**hibari-labs**](https://github.com/hibari-labs/))
-- [**rebar**](https://github.com/hibari/rebar)
-  (forked from [basho/rebar](https://github.com/basho/rebar))
