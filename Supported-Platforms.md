@@ -1,14 +1,14 @@
 Hibari is written in Erlang/OTP.
 
 - **GNU Linux x86_64**
-  * RHEL/CentOS 5.x, 6.x and 7.x
-  * Ubuntu 12.04 LTS or newer
+  * RHEL/CentOS 6.x and 7.x
+  * Ubuntu 14.04 LTS or newer
 
 - **GNU Linux ARMv7**
-  * Ubuntu 12.04 LTS or newer
+  * Ubuntu 14.04 LTS or newer
 
 - **BSD**
-  * FreeBSD RELEASE-10.0
+  * FreeBSD RELEASE-10.0 or newer
 
 - **illumos (Unix Solaris variants)**
   * Joyent SmartOS (64 bit)
